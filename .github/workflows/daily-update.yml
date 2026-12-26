@@ -1,0 +1,43 @@
+name: Daily IPO Auto-Update
+
+on:
+  schedule:
+    # 03:00 UTC = 08:30 AM IST (Before market open)
+    - cron: '0 3 * * *'
+    # 12:00 UTC = 05:30 PM IST (After market close / subscription updates)
+    - cron: '0 12 * * *'
+  workflow_dispatch: # Allows manual 1-click refresh in GitHub UI
+
+permissions:
+  contents: write
+
+jobs:
+  sync-ipos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run daily IPO sync
+        env:
+          IPO_API_URL: ${{ secrets.IPO_API_URL }}
+          IPO_API_KEY: ${{ secrets.IPO_API_KEY }}
+          IPO_API_HEADER: ${{ secrets.IPO_API_HEADER }}
+        run: python3 scripts/update_ipos.py
+
+      - name: Commit & push updated IPO data
+        run: |
+          if [ -n "$(git status --porcelain public/data/ipos.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data/ipos.json
+            git commit -m "chore: daily IPO auto-update [skip ci]"
+            git push
+          else
+            echo "No changes to commit."
+          fi

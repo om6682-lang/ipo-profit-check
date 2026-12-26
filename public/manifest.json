@@ -1,0 +1,17 @@
+{
+  "name": "IPO Profit Check — Daily Auto-Update",
+  "short_name": "IPO Check",
+  "description": "Auto-updating Indian NSE/BSE Mainboard & SME IPO profit analyzer and calculator.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "_comment": "Optional manual overrides merged on every daily auto-sync. Add RHP financials (pe, peerPe, growth, roe, debt, freshPct) or personal estimate notes by IPO id.",
+  "anjali-labtech": {
+    "notes": "Fresh Issue ₹925 Cr (84.1%), OFS ₹175 Cr. Strong 108.72x overall subscription reported."
+  },
+  "sagar-defence": {
+    "notes": "Verify latest exchange allotment & market quotes before listing."
+  }
+}
