@@ -21,8 +21,8 @@ ipo-auto-app/
 
 ## Option 1: 100% Free Hosting + Roj Automatic Update (GitHub Pages + Actions)
 
-1. Is folder ko ek naye **GitHub Repository** me push karein.
-2. GitHub repo → **Settings → Pages** → Source: **Deploy from a branch** → Branch: `main`, Folder: `/public` (ya GitHub Pages workflow use karein).
+1. Live App URL (GitHub Pages): `https://om6682-lang.github.io/ipo-profit-check/`
+2. GitHub repo → **Settings → Pages** → Source: **GitHub Actions** (automatic deploy from `public/` via `.github/workflows/pages.yml`).
 3. GitHub repo → **Actions → Daily IPO Auto-Update** enable karein.
 4. *(Recommended for 100% reliable cloud fetch)*: NSE kabhi-kabhi cloud IPs ko block karta hai. **Settings → Secrets and variables → Actions** me apni koi third-party IPO JSON API add karein:
    - `IPO_API_URL` (e.g. `https://api.ipoalerts.in/...`)
