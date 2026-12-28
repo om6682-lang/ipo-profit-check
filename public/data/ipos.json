@@ -1,12 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T23:07:12+05:30",
-  "updatedAtIST": "27 Dec 2026, 11:07 PM IST",
+  "updatedAt": "2026-12-28T16:38:19+05:30",
+  "updatedAtIST": "28 Dec 2026, 04:38 PM IST",
   "nextScheduledIST": "Daily 8:30 AM & 5:30 PM IST",
   "source": "Verified Seed Snapshot (26 Dec 2026) — Ready for Auto-Sync",
   "lastSyncStatus": "fallback",
   "syncMessage": "Live exchange feed unreachable (or blocked in this environment). Preserved existing records & refreshed IST lifecycle statuses.",
   "syncHistory": [
+    {
+      "timeIST": "28 Dec 2026, 04:38 PM IST",
+      "source": "Verified Seed Snapshot (26 Dec 2026) — Ready for Auto-Sync",
+      "status": "fallback",
+      "count": 10
+    },
     {
       "timeIST": "27 Dec 2026, 11:07 PM IST",
       "source": "Verified Seed Snapshot (26 Dec 2026) — Ready for Auto-Sync",
@@ -42,7 +48,7 @@
       "openDate": "2026-12-28",
       "closeDate": "2026-12-30",
       "listingDate": "2027-01-04",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": "₹252 – ₹265",
       "issuePrice": 265,
       "lotSize": 56,
@@ -63,7 +69,7 @@
       "mood": "neutral",
       "source": "Dec 2026 Public Reports",
       "sourceNote": "Opens 28 Dec 2026. Price, lot (56), issue size ₹429.07 Cr. Re-check Day 3 QIB subscription before applying.",
-      "dateLabel": "Opens 28 Dec – 30 Dec · Lists 04 Jan"
+      "dateLabel": "OPEN NOW · Closes 30 Dec · Lists 04 Jan"
     },
     {
       "id": "oswal-cables",
@@ -74,7 +80,7 @@
       "openDate": "2026-12-28",
       "closeDate": "2026-12-30",
       "listingDate": "2027-01-04",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": "₹100 – ₹106",
       "issuePrice": 106,
       "lotSize": 141,
@@ -95,7 +101,7 @@
       "mood": "neutral",
       "source": "Dec 2026 Public Reports",
       "sourceNote": "Opens 28 Dec 2026. Price (₹100–₹106), lot (141), issue size ₹435 Cr. Check Day 3 QIB demand.",
-      "dateLabel": "Opens 28 Dec – 30 Dec · Lists 04 Jan"
+      "dateLabel": "OPEN NOW · Closes 30 Dec · Lists 04 Jan"
     },
     {
       "id": "shriram-food",
@@ -106,7 +112,7 @@
       "openDate": "2026-12-28",
       "closeDate": "2026-12-30",
       "listingDate": "2027-01-04",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": "₹52 – ₹57",
       "issuePrice": 57,
       "lotSize": 260,
@@ -127,7 +133,7 @@
       "mood": "neutral",
       "source": "Dec 2026 Public Reports",
       "sourceNote": "Opens 28 Dec 2026. Price, lot (260), ₹150.43 Cr (80.3% fresh). Monitor Day 3 institutional demand.",
-      "dateLabel": "Opens 28 Dec – 30 Dec · Lists 04 Jan"
+      "dateLabel": "OPEN NOW · Closes 30 Dec · Lists 04 Jan"
     },
     {
       "id": "conceptia-tech",
@@ -138,7 +144,7 @@
       "openDate": "2026-12-28",
       "closeDate": "2026-12-30",
       "listingDate": "2027-01-04",
-      "status": "upcoming",
+      "status": "open",
       "priceBand": "₹77 – ₹81",
       "issuePrice": 81,
       "lotSize": 1600,
@@ -159,40 +165,7 @@
       "mood": "neutral",
       "source": "Dec 2026 Public Reports",
       "sourceNote": "NSE SME, 100% fresh issue ₹21.07 Cr, min 2 lots (3,200 shares = ₹2,59,200). High liquidity & capital risk.",
-      "dateLabel": "Opens 28 Dec – 30 Dec · Lists 04 Jan"
-    },
-    {
-      "id": "anjali-labtech",
-      "name": "Anjali LabTech",
-      "symbol": "ANJALILAB",
-      "sector": "Pharma / LabTech",
-      "segment": "Mainboard",
-      "openDate": "2026-12-18",
-      "closeDate": "2026-12-22",
-      "listingDate": "2026-12-28",
-      "status": "closed",
-      "priceBand": "₹512 – ₹539",
-      "issuePrice": 539,
-      "lotSize": 27,
-      "minLots": 1,
-      "issueSizeCr": 1100,
-      "freshPct": 84.1,
-      "gmp": 264.5,
-      "gmpNote": "Legacy pre-SEBI-advisory estimate (optional, editable)",
-      "overallSub": 108.72,
-      "qib": null,
-      "nii": null,
-      "retail": null,
-      "pe": null,
-      "peerPe": null,
-      "growth": null,
-      "roe": null,
-      "debt": "unknown",
-      "mood": "neutral",
-      "source": "Dec 2026 Public Reports",
-      "sourceNote": "Price band, lot (27), Fresh/OFS (₹925/₹175 Cr) & 108.72x overall subscription from Dec 2026 reports. Add RHP P/E & ROE for 100% confidence.",
-      "notes": "Fresh Issue ₹925 Cr (84.1%), OFS ₹175 Cr. Strong 108.72x overall subscription reported.",
-      "dateLabel": "Closed 22 Dec · Lists 28 Dec"
+      "dateLabel": "OPEN NOW · Closes 30 Dec · Lists 04 Jan"
     },
     {
       "id": "supreet-chemicals",
@@ -356,6 +329,39 @@
       "source": "Actual Listing (24 Dec 2026)",
       "sourceNote": "Actual listing outcome: Issue ₹153 → Listed ₹166 (+8.50%). Reference benchmark.",
       "dateLabel": "Listed 24 Dec (Actual Result)"
+    },
+    {
+      "id": "anjali-labtech",
+      "name": "Anjali LabTech",
+      "symbol": "ANJALILAB",
+      "sector": "Pharma / LabTech",
+      "segment": "Mainboard",
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
+      "listingDate": "2026-12-28",
+      "status": "listed",
+      "priceBand": "₹512 – ₹539",
+      "issuePrice": 539,
+      "lotSize": 27,
+      "minLots": 1,
+      "issueSizeCr": 1100,
+      "freshPct": 84.1,
+      "gmp": 264.5,
+      "gmpNote": "Legacy pre-SEBI-advisory estimate (optional, editable)",
+      "overallSub": 108.72,
+      "qib": null,
+      "nii": null,
+      "retail": null,
+      "pe": null,
+      "peerPe": null,
+      "growth": null,
+      "roe": null,
+      "debt": "unknown",
+      "mood": "neutral",
+      "source": "Dec 2026 Public Reports",
+      "sourceNote": "Price band, lot (27), Fresh/OFS (₹925/₹175 Cr) & 108.72x overall subscription from Dec 2026 reports. Add RHP P/E & ROE for 100% confidence.",
+      "notes": "Fresh Issue ₹925 Cr (84.1%), OFS ₹175 Cr. Strong 108.72x overall subscription reported.",
+      "dateLabel": "Listed 28 Dec"
     }
   ]
 }
