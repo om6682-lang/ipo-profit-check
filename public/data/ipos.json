@@ -1,12 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:00:14+05:30",
-  "updatedAtIST": "31 Dec 2026, 04:00 PM IST",
+  "updatedAt": "2027-01-01T00:43:37+05:30",
+  "updatedAtIST": "01 Jan 2027, 12:43 AM IST",
   "nextScheduledIST": "Daily 8:30 AM & 5:30 PM IST",
   "source": "Verified Seed Snapshot (26 Dec 2026) — Ready for Auto-Sync",
   "lastSyncStatus": "fallback",
   "syncMessage": "Live exchange feed unreachable (or blocked in this environment). Preserved existing records & refreshed IST lifecycle statuses.",
   "syncHistory": [
+    {
+      "timeIST": "01 Jan 2027, 12:43 AM IST",
+      "source": "Verified Seed Snapshot (26 Dec 2026) — Ready for Auto-Sync",
+      "status": "fallback",
+      "count": 10
+    },
     {
       "timeIST": "31 Dec 2026, 04:00 PM IST",
       "source": "Verified Seed Snapshot (26 Dec 2026) — Ready for Auto-Sync",
